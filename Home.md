@@ -1,21 +1,20 @@
-# Welcome to the projet-cda wiki!
-
+# Projet CDA
 *Quelle solution pour répondre à quel(s) besoin(s)?
 
 L'utilisation régulière de l'intelligence artificielle influe négativement sur nos capacités mentales.
 L'idée principale est donc de créer une application proposant des exercices cérébraux quotidiens. Cela aura pour but de stimuler les neurones de l'utilisateur et ainsi lutter contre la dette cognitive générée par l'IA.
 Ce service permettra aux clients de se rendre compte des potentiels dangers de l'IA, de faire travailler sa matière grise tout en y prenant du plaisir. 
 
-*## Pour qui ?
-### ###Pour les personnes désireuses :
+*Pour qui ?
+Pour les personnes désireuses :
 -d'exercer leurs cerveaux.
 -d'être moins dépendantes face à l'IA.
 -de cultiver un esprit critique.
 -de se détacher du monde numérique.
 
 
-*## Fonctionnalités identifiées 
-### Par priorités métier :
+*Fonctionnalités identifiées 
+Par priorités métier :
 
 1.Création d'un avatar
 -personnalisé selon le goût de l'utilisateur
