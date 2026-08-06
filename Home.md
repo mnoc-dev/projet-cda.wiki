@@ -1,6 +1,6 @@
 # Welcome to the projet-cda wiki!
 
-*## Quelle solution pour répondre à quel(s) besoin(s)?
+*Quelle solution pour répondre à quel(s) besoin(s)?
 
 L'utilisation régulière de l'intelligence artificielle influe négativement sur nos capacités mentales.
 L'idée principale est donc de créer une application proposant des exercices cérébraux quotidiens. Cela aura pour but de stimuler les neurones de l'utilisateur et ainsi lutter contre la dette cognitive générée par l'IA.
