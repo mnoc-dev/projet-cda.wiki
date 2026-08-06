@@ -57,5 +57,3 @@ Ces exercices ont des thématiques telles que :
 
 ==> Géo-Localisation (iframe), ...
 
-Ajouter :
-fonctions techniques
