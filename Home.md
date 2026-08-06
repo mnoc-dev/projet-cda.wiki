@@ -7,34 +7,34 @@ Ce service permettra aux clients de se rendre compte des potentiels dangers de l
 
 ## *Pour qui ?
 Pour les personnes désireuses :
-* -d'exercer leurs cerveaux.
-* -d'être moins dépendantes face à l'IA.
-* -de cultiver un esprit critique.
-* -de se détacher du monde numérique.
+* d'exercer leurs cerveaux.
+* d'être moins dépendantes face à l'IA.
+* de cultiver un esprit critique.
+* de se détacher du monde numérique.
 
 
 ## *Fonctionnalités identifiées 
 ### Par priorités métier :
 
 #### 1.Création d'un avatar
--personnalisé selon le goût de l'utilisateur
--évolue (niveau/expérience) en fonction des exercices effectuées
--personnalisable grâce aux récompenses débloquées
+* personnalisé selon le goût de l'utilisateur.
+* évolue (niveau/expérience) en fonction des exercices effectuées.
+* personnalisable grâce aux récompenses débloquées.
 
 #### 2. Exercices cérébrales (2 par jour)
 Ces exercices ont des thématiques telles que :
--La mémoire
--La compréhension écrite (littérature)
--Les mathématiques
+* La mémoire.
+* La compréhension écrite (littérature).
+* Les mathématiques.
 
 #### 3.Une citation "good mood"
--change périodiquement (une à deux fois par semaine)
--publié le matin permettant aux clients de débuter sa journée sur une touche d'optimisme.
+* change périodiquement (une à deux fois par semaine).
+* publié le matin permettant aux clients de débuter sa journée sur une touche d'optimisme.
 
 #### 4.Une page "prévention"
--informe sur les dangers
--donne des solutions pour réduire l'impact de la dette cognitive
+* informe sur les dangers.
+* donne des solutions pour réduire l'impact de la dette cognitive.
 
 #### 5.Une page "Évènements culturels"
--offre une vision géographique des évènements proches autour de moi
--envoie sur les sites relatifs à ces évènements pour plus de détails
+* offre une vision géographique des évènements proches autour de moi.
+* envoie sur les sites relatifs à ces évènements pour plus de détails.
