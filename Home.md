@@ -7,10 +7,10 @@ Ce service permettra aux clients de se rendre compte des potentiels dangers de l
 
 ## *Pour qui ?
 Pour les personnes désireuses :
--d'exercer leurs cerveaux.
--d'être moins dépendantes face à l'IA.
--de cultiver un esprit critique.
--de se détacher du monde numérique.
+* -d'exercer leurs cerveaux.
+* -d'être moins dépendantes face à l'IA.
+* -de cultiver un esprit critique.
+* -de se détacher du monde numérique.
 
 
 ## *Fonctionnalités identifiées 
