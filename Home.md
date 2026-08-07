@@ -29,7 +29,7 @@ Pour les personnes désireuses :
 
 Fonctionnalités techniques :
 * Création de compte
-* Gestion base de données, ...
+* Gestion base de données
 
 
 
