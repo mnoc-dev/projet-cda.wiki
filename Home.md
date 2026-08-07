@@ -66,7 +66,7 @@ Fonctionnalités techniques :
 
 
 ### 5.Une page "Évènements culturels"
-* offre une vision géographique des évènements proches autour de moi.
+* offre une vision géographique des évènements proches autour de l'utilisateur.
 * envoie sur les sites relatifs à ces évènements pour plus de détails.
 
 
