@@ -42,7 +42,7 @@ Ces exercices ont des thématiques telles que :
 
 Fonctionnalités techniques :
 * Base de données
-* Algorithme interne
+* Algorithmie interne
 
 
 
