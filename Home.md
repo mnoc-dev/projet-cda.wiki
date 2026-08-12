@@ -1,6 +1,6 @@
 
 # Projet CDA
-## Quelle solution pour répondre à quel(s) besoin(s)?
+## Quelle solution pour répondre à quel besoin?
 
 L'utilisation régulière de l'intelligence artificielle influe négativement sur nos capacités mentales.
 > _"Think! About Your Work. Turn off the autopilot and take control. Constantly critique and appraise your work." Andrew Hunt & David Thomas_
@@ -73,23 +73,93 @@ Fonctionnalités techniques :
 Fonctionnalités techniques :
 * Gestion API
 
+***
 
-##Personae
 
-###Mel, étudiant, 18 ans.
-"Je suis étudiant et j'ai l'impression de ne plus réfléchir et apprendre par moi même."
-Objectifs : 
-Se détacher de l'IA
-Apprendre davantage 
-Frustrations : 
 
-###Vivien, employé, 35 ans.
-"Dans mon travail quotidien, j'utilise l'IA à tout moment. J'ai peur de ne plus être performant sans."
-Objectifs :
-Frustrations : 
 
-###Françoise, retraitée, 67 ans.
-"L'IA est un outil magnifique pour les tâches quotidiennes mais je me sens parfois dépendante et comme engloutie par cette nouvelle technologie."
-Objectifs :
-Frustrations : 
+## Personae
+
+### Mel, étudiant, 18 ans.
+_"Je suis étudiant et j'ai l'impression de ne plus réfléchir et apprendre par moi même."_
+
+
+#### Motivation :
+* Se sentir plus intelligent.
+* Gagner en confiance.
+
+#### Objectif :
+* Retrouver de l'autonomie dans son apprentissage.
+
+#### Frustration : 
+* Sentiment de fraude, de triche à utiliser l'IA 
+
+#### Aime :
+* Avatar
+* Exercices
+
+#### Aime pas :
+* Prévention
+* Évènements culturels
+
+#### Indifférent : 
+* Citation
+
+***
+
+
+### Vivien, employé, 35 ans.
+_"Dans mon travail quotidien, j'utilise l'IA à tout moment. J'ai peur de ne plus être performant sans."_
+
+#### Motivation :
+* Rester compétitif dans son poste
+* Être reconnu par ces collègues et ces supérieurs  comme quelqu'un de compétent
+
+#### Objectif :
+* Retrouver sa capacité d'analyse
+* Utiliser l'IA comme un outil
+
+#### Frustration : 
+* Sentiment d'inutilité, d'obsolescence face à l'IA dans son entreprise.
+
+#### Aime :
+* Prévention
+* Exercices
+* Citation
+
+#### Aime pas :
+
+
+#### Indifférent :
+* Avatar
+* Évènements culturels
+
+***
+
+
+### Françoise, retraitée, 67 ans.
+_"L'IA est un outil magnifique pour les tâches quotidiennes mais je me sens parfois dépendante et comme engloutie par cette nouvelle technologie."_
+
+#### Motivation :
+* Rester active mentalement
+* Garder son autonomie le plus longtemps possible
+
+#### Objectif :
+* Entretenir son cerveau tel un muscle
+
+#### Frustration : 
+* Sentiment d'oublier de plus en plus
+
+#### Aime :
+* Exercices
+* Citation
+* Évènements culturels
+
+#### Aime pas :
+* Avatar
+* Prévention
+
+#### Indifférent :
+* Évènements culturels
+
 
