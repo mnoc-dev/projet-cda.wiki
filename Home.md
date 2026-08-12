@@ -74,3 +74,22 @@ Fonctionnalités techniques :
 * Gestion API
 
 
+##Personae
+
+###Mel, étudiant, 18 ans.
+"Je suis étudiant et j'ai l'impression de ne plus réfléchir et apprendre par moi même."
+Objectifs : 
+Se détacher de l'IA
+Apprendre davantage 
+Frustrations : 
+
+###Vivien, employé, 35 ans.
+"Dans mon travail quotidien, j'utilise l'IA à tout moment. J'ai peur de ne plus être performant sans."
+Objectifs :
+Frustrations : 
+
+###Françoise, retraitée, 67 ans.
+"L'IA est un outil magnifique pour les tâches quotidiennes mais je me sens parfois dépendante et comme engloutie par cette nouvelle technologie."
+Objectifs :
+Frustrations : 
+
