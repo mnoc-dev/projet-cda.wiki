@@ -153,7 +153,6 @@ _"L'IA est un outil magnifique pour les tâches quotidiennes mais je me sens par
 #### Aime :
 * Exercices
 * Citation
-* Évènements culturels
 
 #### Aime pas :
 * Avatar
