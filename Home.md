@@ -32,7 +32,7 @@ Fonctionnalités techniques :
 
 
 
-### 2. Exercices cérébrales
+### 2.Exercices cérébrales
 Ces exercices(2 par jour) ont des thématiques telles que :
 * Textes à trous
 * Calculs mentaux
