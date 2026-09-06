@@ -16,10 +16,9 @@ Ce service permettra aux clients de se rendre compte des potentiels dangers de l
 Pour les personnes désireuses :
 * d'exercer leurs cerveaux.
 * d'être moins dépendantes face à l'IA.
-* de cultiver un esprit critique.
 
 
-## Fonctionnalités métiers identifiées :
+## Fonctionnalités métiers :
 
 
 ### 1.Création d'un avatar
@@ -35,14 +34,14 @@ Fonctionnalités techniques :
 
 ### 2. Exercices cérébrales (2 par jour)
 Ces exercices ont des thématiques telles que :
-* La mémoire.
-* La compréhension écrite (littérature).
-* Les mathématiques.
+* Textes à trous
+* Calculs mentaux
+
 
 
 Fonctionnalités techniques :
 * Base de données
-* Algorithmie interne
+* Calcul de l'expérience
 
 
 
@@ -53,6 +52,7 @@ Fonctionnalités techniques :
 
 Fonctionnalités techniques :
 * Gestion API
+* Gestion d'un bouton "partager"
 
 
 
@@ -63,15 +63,8 @@ Fonctionnalités techniques :
 
 Fonctionnalités techniques :
 * Flux RSS
-
-
-### 5.Une page "Évènements culturels"
-* offre une vision géographique des évènements proches autour de l'utilisateur.
-* envoie sur les sites relatifs à ces évènements pour plus de détails.
-
-
-Fonctionnalités techniques :
-* Gestion API
+* Bouton "article lu"
+* Barre de recherche + filtre
 
 ***
 
@@ -100,7 +93,6 @@ _"Je suis étudiant et j'ai l'impression de ne plus réfléchir et apprendre par
 
 #### Aime pas :
 * Prévention
-* Évènements culturels
 
 #### Indifférent : 
 * Citation
@@ -132,7 +124,6 @@ _"Dans mon travail quotidien, j'utilise l'IA à tout moment. J'ai peur de ne plu
 
 #### Indifférent :
 * Avatar
-* Évènements culturels
 
 ***
 
@@ -159,6 +150,6 @@ _"L'IA est un outil magnifique pour les tâches quotidiennes mais je me sens par
 * Prévention
 
 #### Indifférent :
-* Évènements culturels
+
 
 
