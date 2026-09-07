@@ -2,8 +2,8 @@
 # Projet CDA
 ## Quelle solution pour répondre à quel besoin?
 
-L'utilisation régulière de l'intelligence artificielle influe négativement sur nos capacités mentales.
-> _"Think! About Your Work. Turn off the autopilot and take control. Constantly critique and appraise your work." Andrew Hunt & David Thomas_
+L'utilisation régulière de l'intelligence artificielle influe négativement sur nos capacités mentales (voir l'étude du MIT: “Your Brain on ChatGPT”).
+
 
 
 *L'idée principale est donc de créer une application proposant des exercices cérébraux quotidiens.*       
@@ -27,7 +27,8 @@ Pour les personnes désireuses :
 * personnalisable grâce aux récompenses débloquées.
 
 Fonctionnalités techniques :
-* Création de compte
+* Création de compte 
+* Envoi d'emails pour l'authentification
 * Gestion base de données
 
 
@@ -51,8 +52,9 @@ Fonctionnalités techniques :
 
 
 Fonctionnalités techniques :
-* Gestion API
-* Gestion d'un bouton "partager"
+* API externe
+* Un bouton "partager"
+* Stockage citation favorite
 
 
 
