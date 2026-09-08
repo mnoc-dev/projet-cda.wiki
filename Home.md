@@ -43,7 +43,7 @@ Ces exercices(2 par jour) ont des thématiques telles que :
 Fonctionnalités techniques :
 * Base de données
 * Calcul de l'expérience
-
+* Structure générique 
 
 
 ### 3.Une citation "good mood"
